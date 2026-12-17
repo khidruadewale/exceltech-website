@@ -1036,6 +1036,58 @@ footer{
   0%,100%{transform:translateY(0)}
   50%{transform:translateY(-6px)}
 }
+/* ── Team Member ── */
+  .team-section .team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  gap: 20px;
+  max-width: 1240px;
+}
+
+.team-member {
+  min-width: 0;
+  overflow: hidden;
+  background: #141c2d;
+  border: 1px solid #2a3548;
+  border-radius: 16px;
+}
+
+.team-member-photo {
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.team-member-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.team-member-info {
+  padding: 18px 20px 20px;
+}
+
+.team-member-name {
+  margin: 0;
+  color: #f5f7fb;
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.team-member-role {
+  margin: 6px 0 0;
+  color: #50dfc3;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 540px) {
+  .team-section .team-grid {
+    grid-template-columns: minmax(0, 360px);
+    justify-content: center;
+  }
+}
 </style>
 </head>
 <body>
@@ -1405,22 +1457,63 @@ footer{
           <div class="hero-badge"><span class="badge-dot"></span>Our Team</div>
         <h2 class="sec-title">The Team Behind Excel Technology</h2>
       </div>
-      <div class="team-grid">
-        <div class="team-card reveal">
-          <div class="team-avatar">FK</div>
-          <div>
-            <div class="team-name">Engr. Fawzan Khidru</div>
-            <div class="team-role">CEO — Excel Technology Solutions</div>
-          </div>
+    <div class="team-grid">
+    
+      <article class="team-member">
+        <div class="team-member-photo">
+          <img src="assets/images/team/Khidru Fawzan Suroqoh.png"
+               alt="" loading="lazy">
         </div>
-        <div class="team-card reveal">
-          <div class="team-avatar">MO</div>
-          <div>
-            <div class="team-name">Engr. Muhammad Osinowo </div>
-            <div class="team-role">Co-Founder &amp; CFO — Excel Technology Solutions</div>
-          </div>
+        <div class="team-member-info">
+          <h3 class="team-member-name">Engr. Fawzan Khidru</h3>
+          <p class="team-member-role">CEO</p>
         </div>
-      </div>
+      </article>
+    
+      <article class="team-member">
+        <div class="team-member-photo">
+          <img src="assets/images/team/Muhammad Yasir Osinowo.png"
+               alt="" loading="lazy">
+        </div>
+        <div class="team-member-info">
+          <h3 class="team-member-name">Engr. Muhammad Osinowo</h3>
+          <p class="team-member-role">Co-Founder &amp; CFO</p>
+        </div>
+      </article>
+    
+      <article class="team-member">
+        <div class="team-member-photo">
+          <img src="assets/images/team/Khidru Fatiulai Surooqoh.png"
+               alt="" loading="lazy">
+        </div>
+        <div class="team-member-info">
+          <h3 class="team-member-name">Khidru Fatiulai Surooqoh</h3>
+          <p class="team-member-role">Graphics Designer</p>
+        </div>
+      </article>
+    
+      <article class="team-member">
+        <div class="team-member-photo">
+          <img src="assets/images/team/Khidru jalaludeen.png"
+               alt="" loading="lazy">
+        </div>
+        <div class="team-member-info">
+          <h3 class="team-member-name">Khidru Jalaludeen</h3>
+          <p class="team-member-role">COO</p>
+        </div>
+      </article>
+    
+      <article class="team-member">
+        <div class="team-member-photo">
+          <img src="assets/images/team/Muhammad Aris Syafi'i.png"
+               alt="" loading="lazy">
+        </div>
+        <div class="team-member-info">
+          <h3 class="team-member-name">Muhammad Aris Syafi'i</h3>
+          <p class="team-member-role">CTO</p>
+        </div>
+      </article>
+    
     </div>
 
     <div class="clients-section">
